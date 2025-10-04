@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>IA Psicología</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <div id="login-container">
+    <h2>Iniciar Sesión</h2>
+    <input type="text" id="usuario" placeholder="Usuario">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button onclick="login()">Ingresar</button>
+    <p id="mensaje"></p>
+  </div>
+
+  
+  <div id="panel-usuario" class="oculto">
+    <header>
+      <h2>Asistente Virtual de Apoyo Emocional</h2>
+      <p id="bienvenida"></p>
+    </header>
+    <main>
+      <div id="chatbox"></div>
+      <input type="text" id="entrada" placeholder="Escribe cómo te sientes...">
+      <button onclick="enviarMensaje()">Enviar</button>
+      <br><br>
+      <button onclick="logout()">Cerrar Sesión</button>
+    </main>
+  </div>
+
+  
+  <div id="panel-admin" class="oculto">
+    <nav>
+      <ul>
+        <li><a href="#" onclick="mostrarModulo('pacientes')">Pacientes</a></li>
+        <li><a href="#" onclick="mostrarModulo('recursos')">Recursos</a></li>
+        <li><a href="#" onclick="mostrarModulo('acerca')">Acerca de</a></li>
+        <li><a href="#" onclick="logout()">Salir</a></li>
+      </ul>
+    </nav>
+
+    <div class="contenido">
+      <h2 id="bienvenida-admin"></h2>
+
+      
+      <section id="modulo-pacientes" class="modulo">
+        <h3>Pacientes Registrados</h3>
+        <table border="1" id="tabla-pacientes">
+          <thead>
+            <tr>
+              <th>ID</th><th>Nombre</th><th>Tipo ID</th><th>Número</th><th>Problema</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      
+      <section id="modulo-recursos" class="modulo oculto">
+        <center><h3>Video Introductorio</h3>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/3-OX_xXBdkk?si=zaMkf8HSPnV1r46A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+
+        <center><h3>Mapa</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1958.33890892268!2d-74.78851424421238!3d10.98767311519791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef42da6e7a05c87%3A0x1ce730909ddb4440!2sCafeter%C3%ADa%20ITSA!5e0!3m2!1ses!2sco!4v1759543521792!5m2!1ses!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></center>
+      </section>
+
+      
+      <section id="modulo-acerca" class="modulo oculto">
+        <h3>Acerca de esta aplicación</h3>
+        <p>Este sistema fue diseñado como un prototipo educativo de una IA de apoyo emocional.</p>
+        <p>El administrador puede gestionar la información de pacientes, acceder a recursos y visualizar información adicional.</p>
+      </section>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

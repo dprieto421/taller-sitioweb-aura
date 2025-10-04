@@ -1,0 +1,4 @@
+[
+  { "usuario": "admin", "password": "1234", "rol": "admin", "nombre": "Psicólogo Supervisor" },
+  { "usuario": "ana", "password": "5678", "rol": "usuario", "nombre": "Ana Gómez" }
+]

@@ -1,0 +1,6 @@
+[
+  { "id": "U001", "nombre": "Carlos Pérez", "tipo_id": "CC", "numero_id": "100200300", "problema": "Ansiedad" },
+  { "id": "U002", "nombre": "Laura Martínez", "tipo_id": "CC", "numero_id": "200300400", "problema": "Depresión leve" },
+  { "id": "U003", "nombre": "José Ramírez", "tipo_id": "TI", "numero_id": "11223344", "problema": "Estrés académico" },
+  { "id": "U004", "nombre": "María López", "tipo_id": "CC", "numero_id": "99887766", "problema": "Insomnio" }
+]
